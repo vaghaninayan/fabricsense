@@ -15,4 +15,4 @@ Academic publication + working MVP demo using zero-budget phone camera approach.
 Phase 1: Dataset Collection & Baseline Classifier (Weeks 1-4)
 
 ## Author
-Bhargav Hirpara | May 2026
+Nayan Vaghani| May 2026
